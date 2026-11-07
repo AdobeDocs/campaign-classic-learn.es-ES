@@ -51,6 +51,6 @@ La administración de la fatiga controla la frecuencia y la cantidad de mensajes
 
 En este vídeo se explica cómo implementar la administración de la fatiga en Adobe Campaign Classic mediante filtros.
 
->[!VIDEO](https://video.tv.adobe.com/v/25091?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507471?captions=spa&quality=12&learn=on){transcript=true}
 
 Visite la documentación del producto para obtener más información acerca de [tipologías de campaña](https://experienceleague.adobe.com/docs/campaign-classic/using/orchestrating-campaigns/campaign-optimization/about-campaign-typologies.html?lang=es).
